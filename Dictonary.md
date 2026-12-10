@@ -1,8 +1,10 @@
 **Dictionary**
 
 
-- constructionPlan --> Bauplan, wo die Einzelteile aufgezeichnet sind
+- constrPlan --> 'Construction Plan Bauplan, wo die Einzelteile aufgezeichnet sind
 
 - panel --> Holzplatte
 
-- components --> Die Einzelteile Teile aus dem Bauplan
+- cmpt --> 'components' Die Einzelteile Teile aus dem Bauplan
+
+- triangleCmpt --> Die Einzelteile in Dreiecke vereinfacht
