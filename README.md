@@ -1,2 +1,2 @@
 # Birdhouse-Nesting
-This is my project for the Structured Programming module at FHV. I want to develop a program that arranges the parts of a birdhouse on wooden panels as space-efficiently as possible. The input is the panel dimensions and component shapes. Each component is a polygon, internally split into triangles to simplify overlap checks.
+Dies ist mein Projekt für das Fach „Strukturierte Programmierung“ an der FHV. Ich möchte ein Programm entwickeln, das die Teile eines Vogelhäuschens so platzsparend wie möglich auf Holzplatten anordnet. Als Eingabe dienen die Maße der Platten und die Formen der Bauteile. Jedes Bauteil ist ein Polygon, das intern in Dreiecke unterteilt ist, um die Überprüfung auf Überlappungen zu vereinfachen.
