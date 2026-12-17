@@ -1,0 +1,11 @@
+**Platzierung der Teile (compt.)**
+
+Neuer Ansatz: nicht in Dreiecke Teilen, sondern um die nicht viereckigen Teile das kleinstmögliche Reckteck ziehen
+
+- Die Teile sollen der größe nach platziert werden; starte mit dem größten; das kleinste soll als letztens platziert werden
+- 1. Teil wird links oben platziert
+- für die Teile wird von links nach rechts und von oben nach unten nach platz auf der Platte gesucht
+
+- Es wird links oben angefangen zu prüfen ob ein Teil platz hat
+- wenn es kein Platz hat --> wenn Teil ein Rechteck ist --> um 90° drehen und nochmal prüfen
+- 
