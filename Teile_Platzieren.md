@@ -15,7 +15,7 @@ Neuer Ansatz: nicht in Dreiecke Teilen, sondern um die nicht viereckigen Teile d
 solange wiederholen bis alle Teile platziert sind
 
 
-** Mermaid Chart**
+**Mermaid Chart**
 
 ```mermaid
 flowchart TD
