@@ -6,6 +6,11 @@ Neuer Ansatz: nicht in Dreiecke Teilen, sondern um die nicht viereckigen Teile d
 - 1. Teil wird links oben platziert
 - für die Teile wird von links nach rechts und von oben nach unten nach platz auf der Platte gesucht
 
-- Es wird links oben angefangen zu prüfen ob ein Teil platz hat
-- wenn es kein Platz hat --> wenn Teil ein Rechteck ist --> um 90° drehen und nochmal prüfen
-- 
+1. Es wird links oben angefangen zu prüfen ob ein Teil platz hat
+2.  wenn es kein Platz hat --> wenn Teil ein Rechteck ist --> um 90° drehen und nochmal prüfen
+3.  wenn es keinen Platz hat --> nach unten verschieben und verfahren von oben (1.) wiederholen
+4. wenn es keinen Platz hat --> so lange nach unten schieben biss die grenze der Holzplatte erreicht wurde *(untere grenze)*
+5. wenn es keinen Platz hat --> nach rechts verschieben *um wie viel?; um das größte Teil?; um das kleinste Teil?;*
+
+solange wiederholen bis alle Teile platziert sind
+
