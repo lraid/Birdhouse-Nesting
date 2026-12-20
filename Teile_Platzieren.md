@@ -24,7 +24,7 @@ flowchart TD
     C["Teile nach Größe sortieren: größtes zuerst"]
     D["Nächstes Teil wählen und links oben beginnen"]
     E{"Passt das Teil ohne Überlappung auf die Platte?"}
-    F{"Ist das Teil rechteckig?"}
+    F{"Ist das Teil ein Quadrat?"}
     G["Einmal um 90° drehen"]
     H{"Passt das gedrehte Teil?"}
     I["Zurückdrehen"]
@@ -40,8 +40,8 @@ flowchart TD
     A --> B --> C --> D --> E
     E -->|Ja| N
     E -->|Nein| F
-    F -->|Ja| G --> H
-    F -->|Nein| J
+    F -->|Nein| G --> H
+    F -->|Ja| J
     H -->|Ja| N
     H -->|Nein| I --> J
     J -->|Ja| K --> E
