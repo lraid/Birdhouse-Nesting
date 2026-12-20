@@ -52,10 +52,10 @@ flowchart TD
     O -->|Nein| D
     O -->|Ja| P
 
-    classDef process fill:#eef2ff,stroke:#818cf8,color:#111827
-    classDef decision fill:#fff7ed,stroke:#fb923c,color:#111827
-    classDef result fill:#f0fdfa,stroke:#2dd4bf,color:#111827
-    classDef error fill:#fef2f2,stroke:#f87171,color:#111827
+    classDef process fill:#eef2ff,stroke:#818cf8
+    classDef decision fill:#fff7ed,stroke:#fb923c
+    classDef result fill:#f0fdfa,stroke:#2dd4bf
+    classDef error fill:#fef2f2,stroke:#f87171
     class B,C,D,G,I,K,L,N process
     class E,F,H,J,M,O decision
     class A,P result
